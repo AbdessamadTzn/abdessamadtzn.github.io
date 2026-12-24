@@ -1,7 +1,8 @@
-title: "Abdessamad Touzani"
-description: "Notes on machine learning, AI research, and the engineering of intelligent systems."
-url: "https://abdessamadtzn.github.io"
-baseurl: ""
+title: Abdessamad Touzani
+description: Data & AI Engineer focused on machine learning and AI research.
+author:
+  name: Abdessamad Touzani
+
 theme: minima
 markdown: kramdown
 permalink: /:categories/:title/
