@@ -1,0 +1,17 @@
+title: "Abdessamad Touzani"
+description: "Notes on machine learning, AI research, and the engineering of intelligent systems."
+url: "https://abdessamadtzn.github.io"
+baseurl: ""
+theme: minima
+markdown: kramdown
+permalink: /:categories/:title/
+author:
+  name: "Abdessamad Touzani"
+  bio: "Data & AI Engineer focused on machine learning, AI research, and AI systems."
+  linkedin: "https://www.linkedin.com/in/abdessamadtouzani/"
+  github: "https://github.com/AbdessamadTzn"
+header_pages:
+  - research.md
+  - engineering.md
+  - experiments.md
+  - about.md
