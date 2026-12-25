@@ -9,4 +9,4 @@ I'm Abdessamad, a Data & AI Engineer focused on machine learning, AI research an
 
 This blog is where I study the foundations behind machine learning, look at new AI architectures, and write down what it takes to turn ideas into reliable software. Expect technical explanations, mathematical intuition, implementation notes and small experiments.
 
-[GitHub](https://github.com/AbdessamadTzn) · [LinkedIn](https://www.linkedin.com/in/abdessamadtouzani/)
+[GitHub](https://github.com/AbdessamadTzn) · [Portfolio](https://abdessamadtouzani.com)

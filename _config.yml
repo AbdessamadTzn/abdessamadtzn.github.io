@@ -5,7 +5,7 @@ baseurl: ""
 
 author:
   name: "Abdessamad Touzani"
-  linkedin: "https://www.linkedin.com/in/abdessamadtouzani/"
+  portfolio: "https://abdessamadtouzani.com"
   github: "https://github.com/AbdessamadTzn"
 
 markdown: kramdown
